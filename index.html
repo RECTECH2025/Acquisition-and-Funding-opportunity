@@ -1,0 +1,374 @@
+import React, { useState } from 'react';
+
+// Main App component
+const App = () => {
+  const [activeTab, setActiveTab] = useState('fundingOpportunity');
+
+  // Content for the "Project Funding & Acquisition Opportunity" tab
+  const FundingOpportunityContent = () => (
+    <div className="p-6">
+      <h1 className="text-3xl font-bold text-gray-800 mb-6">Project Funding & Acquisition Opportunity: A Comprehensive Overview</h1>
+
+      <section className="mb-8">
+        <h2 className="text-2xl font-semibold text-gray-700 mb-4">1. Executive Summary</h2>
+        <p className="text-gray-600 leading-relaxed">
+          This offering provides a cash-backed, institutional-grade liquidity solution for owners and operators of high-value businesses and assets. Through the acquisition of the asset, the buyer funds the project's capital expenditure (CAPEX) needs, taking full control and ownership, and agrees on a revenue share scheme with the seller. This process delivers fast, secure, and bank-compliant capital to qualified asset holders via a Structured Certificate of Deposit (SCD) backed by USD reserves at a top-tier bank. Funds are delivered through a formal escrow process, ensuring simultaneous exchange of value.
+        </p>
+      </section>
+
+      <section className="mb-8">
+        <h2 className="text-2xl font-semibold text-gray-700 mb-4">2. Purpose and Scope of This Offering</h2>
+        <p className="text-gray-600 leading-relaxed">
+          This is a private, non-solicitation offer to engage in the structured acquisition, financing, or monetization of qualified assets. It is designed for entities seeking to:
+        </p>
+        <ul className="list-disc list-inside text-gray-600 ml-4 mt-2 space-y-1">
+          <li>Monetize valuable business or energy-related asset holdings.</li>
+          <li>Raise capital through non-dilutive, cash-backed funding instruments.</li>
+          <li>Obtain immediate liquidity for development, expansion, or recapitalization.</li>
+          <li>Exit ownership through an acquisition or transfer to a Special Purpose Vehicle (SPV) formed and owned by the acquirer.</li>
+        </ul>
+        <p className="text-gray-600 leading-relaxed mt-2">
+          This offering is a direct proposal to engage in the structured acquisition, financing, or monetization of qualified assets in exchange for liquidity secured by a fully funded SCD.
+        </p>
+      </section>
+
+      <section className="mb-8">
+        <h2 className="text-2xl font-semibold text-gray-700 mb-4">3. Transaction Structure Overview</h2>
+        <p className="text-gray-600 leading-relaxed mb-2">
+          The transaction is structured around the issuance of a Structured Certificate of Deposit (SCD) and a robust escrow and Delivery Versus Payment (DVP) execution process.
+        </p>
+        <h3 className="text-xl font-medium text-gray-700 mb-2">3.1. SCD Issuance</h3>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          The acquiring entity issues an SCD backed by USD reserves held at a top-tier world bank. The SCD represents the commitment to pay or fund the seller. SCDs may be issued in denominations from $50 million to USD 5 billion, each with guaranteed high-yield interest payments secured by a separate top world bank.
+        </p>
+        <h3 className="text-xl font-medium text-gray-700 mb-2">3.2. Escrow and Delivery Versus Payment (DVP) Execution</h3>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          The SCD, Proof of Funds (PoF), asset documentation, and all commitments are placed into escrow. Upon successful transfer of title or contractual interest in the asset(s), the escrow agent releases the cash or SCD to the seller via a DVP mechanism, ensuring simultaneous exchange of value and reducing counterparty risk.
+        </p>
+        <h3 className="text-xl font-medium text-gray-700 mb-2">3.3. Escrow Timing</h3>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Funds and/or SCD instruments are delivered within 24–72 banking hours of full execution of definitive agreements.
+        </p>
+        <h3 className="text-xl font-medium text-gray-700 mb-2">3.4. Top World Bank Involvement</h3>
+        <p className="text-gray-600 leading-relaxed">
+          The bank holding the cash that backs the SCD is distinct from the institution underwriting the high-yield interest payments, providing a multi-tiered guarantee structure with global financial institutions.
+        </p>
+      </section>
+
+      <section className="mb-8">
+        <h2 className="text-2xl font-semibold text-gray-700 mb-4">4. Seller Obligations and Asset Contribution</h2>
+        <p className="text-gray-600 leading-relaxed mb-2">
+          To facilitate a smooth and successful transaction, the seller has specific obligations and must provide certain asset contributions.
+        </p>
+        <h3 className="text-xl font-medium text-gray-700 mb-2">4.1. Commitment Fee</h3>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          A 1% Commitment Fee, based solely on the Phase I Acquisition Facility, is paid by the seller at the time of closing. This fee serves as formal consideration and establishes a binding engagement. This fee is fully refundable by the escrow attorney in the event of non-performance by the acquiring entity.
+        </p>
+        <h3 className="text-xl font-medium text-gray-700 mb-2">4.2. Closing Requirements</h3>
+        <p className="text-gray-600 leading-relaxed mb-2">
+          The following documents and information are required before closing:
+        </p>
+        <ul className="list-disc list-inside text-gray-600 ml-4 mt-2 space-y-1">
+          <li>Final executed business plan.</li>
+          <li>Asset title, contracts, or rights.</li>
+          <li>Closing balance sheet and/or pro forma financial forecast.</li>
+          <li>Certified asset valuation reports or appraisals confirming the fair market value of assets or collateral to be transferred.</li>
+        </ul>
+        <h3 className="text-xl font-medium text-gray-700 mb-2 mt-4">4.3. Closing Costs</h3>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Closing costs shall be paid by the seller in the amount of $50,000 USD per USD 50,000,000 of the transaction value.
+        </p>
+        <h3 className="text-xl font-medium text-gray-700 mb-2">4.4. SCD Settlement and Account Requirements</h3>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          The seller may be required to open a securities wealth management account capable of accepting a bank-grade Structured Certificate of Deposit (SCD) issued by the acquiring entity.
+        </p>
+        <h3 className="text-xl font-medium text-gray-700 mb-2">4.5. Liquidity Pathway</h3>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          The initial transaction—the closing conducted in escrow and issuance of the SCD—constitutes the primary liquidity event. This closing crystallizes liquidity by delivering the SCD, a direct, negotiable payment instrument fully representing cash or cash equivalents. The SCD may be used immediately to clear and settle debts, obligations, or leveraged in financial transactions. Post-acquisition activities focus on generating fiat currency disbursements by monetizing or converting the acquired assets and structured instruments.
+        </p>
+        <h3 className="text-xl font-medium text-gray-700 mb-2">4.6. Eligible Transactions</h3>
+        <p className="text-gray-600 leading-relaxed">
+          Eligible transaction formats include acquisitions, structured finance arrangements, promissory notes, convertible debt, and other contractual forms involving the project or target company.
+        </p>
+      </section>
+
+      <section className="mb-8">
+        <h2 className="text-2xl font-semibold text-gray-700 mb-4">5. Asset Ownership and Post-Acquisition Structure</h2>
+        <p className="text-gray-600 leading-relaxed mb-2">
+          Upon closing, the acquiring entity will assume 100% legal and registered equity ownership of the project and any associated entities.
+        </p>
+        <h3 className="text-xl font-medium text-gray-700 mb-2">5.1. Special Purpose Vehicle (SPV)</h3>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Where applicable, the acquiring entity will form and own an SPV to operate the asset. In other scenarios, the acquiring entity may hold a controlling interest via ownership assignment, lien, or contractual rights. All structures include full title segregation, risk management, and insurance.
+        </p>
+        <h3 className="text-xl font-medium text-gray-700 mb-2">5.2. Beneficial Ownership of Seller</h3>
+        <p className="text-gray-600 leading-relaxed mb-2">
+          Despite the full legal transfer of ownership, the seller shall retain a defined beneficial ownership interest in the project of up to 49%. This beneficial interest entitles the seller to:
+        </p>
+        <ul className="list-disc list-inside text-gray-600 ml-4 mt-2 space-y-1">
+          <li>A share in distributable profits, calculated after taxes, operating expenses, and debt service, on a pro rata basis with any other profit participants.</li>
+          <li>Access to certain project information and reports, including quarterly financial statements and project updates.</li>
+          <li>A right to participate in strategic discussions.</li>
+          <li>Other entitlements as described in the beneficial ownership agreement or future documents.</li>
+        </ul>
+        <h3 className="text-xl font-medium text-gray-700 mb-2 mt-4">5.3. Post-Acquisition Transition Obligations</h3>
+        <p className="text-gray-600 leading-relaxed mb-4">
+          Following the closing, the operating company and its existing management team shall continue to operate and manage the company as-is for sixty (60) calendar days. During this transition, they must cooperate fully with the acquiring entity, manage the business responsibly, refrain from material changes without consent, and remain responsible for operational expenses.
+        </p>
+        <h3 className="text-xl font-medium text-gray-700 mb-2">5.4. Governance Role Disclaimer</h3>
+        <p className="text-gray-600 leading-relaxed">
+          The acquiring entity will assume a governance and oversight role, including strategic direction and performance monitoring. However, it will not participate in or be responsible for the day-to-day operations, management decisions, or routine business functions of the acquired entity. Operational autonomy remains with the existing management team or designated operational leadership.
+        </p>
+      </section>
+
+      <section className="mb-8">
+        <h2 className="text-2xl font-semibold text-gray-700 mb-4">6. Escrow Process and Governance</h2>
+        <p className="text-gray-600 leading-relaxed mb-2">
+          All documents, instruments, and confirmations are submitted to an approved third-party escrow custodian. The escrow agent confirms receipt of:
+        </p>
+        <ul className="list-disc list-inside text-gray-600 ml-4 mt-2 space-y-1">
+          <li>Structured Certificate of Deposit (SCD).</li>
+          <li>Declaration of Cash Backing the SCD.</li>
+          <li>Asset transfer agreements and exhibits.</li>
+          <li>Escrow Agreement + Instructions.</li>
+        </ul>
+      </section>
+
+      <section className="mb-8">
+        <h2 className="text-2xl font-semibold text-gray-700 mb-4">7. Key Definitions</h2>
+        <ul className="list-disc list-inside text-gray-600 ml-4 mt-2 space-y-1">
+          <li><strong>Acquisition Price:</strong> The agreed amount payable for the equity and assets of the asset by the transfer of all shares/assets to the acquiring entity by the seller.</li>
+          <li><strong>Admin Hold:</strong> An administrative hold account established at a Tier-1 London bank for holding Development Capital funds generating interest.</li>
+          <li><strong>Closing:</strong> The date on which (a) all shares of and assets are transferred by seller to the acquiring entity; (b) Commitment Fee 1 is paid by seller to the acquiring entity; and (c) all Closing Deliverables are delivered to escrow.</li>
+          <li><strong>Commitment Fee 1:</strong> Initial fee of 1% of acquisition costs, plus $50,000 USD/$50mn in Closing costs payable at Closing.</li>
+          <li><strong>Commitment Fee 2:</strong> Secondary fee for development costs, payable from Admin Hold interest proceeds 60–90 days after Closing (if applicable).</li>
+          <li><strong>Development Capital:</strong> The total USD capital commitment dedicated to project acquisition and development post-acquisition.</li>
+          <li><strong>Delivery Versus Payment (DVP):</strong> The escrow-based process whereby delivery of assets and payment are simultaneous.</li>
+          <li><strong>Escrow Agent:</strong> Responsible for holding assets and funds pending conditions for release.</li>
+          <li><strong>Funds:</strong> Cash or cash equivalents denominated in United States Dollars (USD), as defined under GAAP and IFRS.</li>
+          <li><strong>Irrevocable Payment Order (IPO):</strong> A binding order issued by the seller/developer to draw funds from the Admin Hold for the development of the project.</li>
+          <li><strong>Proof of Funds (POF):</strong> Documents evidencing the availability of funds in the form of SCDs.</li>
+          <li><strong>Structured Certificate of Deposit (SCD):</strong> A cash-equivalent financial instrument issued by the acquiring entity representing a payment commitment.</li>
+          <li><strong>Settlement:</strong> Completion of all transactions, including liquidity events and final fund disbursements for Closing.</li>
+        </ul>
+      </section>
+
+      <section className="mb-8">
+        <h2 className="text-2xl font-semibold text-gray-700 mb-4">8. Risk Disclosure and Compliance</h2>
+        <p className="text-gray-600 leading-relaxed mb-2">
+          While the SCD is backed by cash reserves at a top-tier bank and governed through escrow, all investments and transactions carry inherent risks. These include, but are not limited to, regulatory changes, asset valuation fluctuations, counterparty risks, and market liquidity conditions.
+        </p>
+        <p className="text-gray-600 leading-relaxed mb-2">
+          All parties must ensure compliance with applicable securities laws, anti-money laundering (AML), and know-your-customer (KYC) regulations within their respective jurisdictions. The acquiring entity reserves the right to suspend or terminate transactions in the event of regulatory non-compliance or other material concerns.
+        </p>
+        <p className="text-gray-600 leading-relaxed">
+          No representation or warranty is made regarding future asset performance or interest yields beyond the terms explicitly stated. Parties should conduct independent due diligence and seek appropriate legal and financial advice.
+        </p>
+      </section>
+
+      <section className="mb-8">
+        <h2 className="text-2xl font-semibold text-gray-700 mb-4">9. Due Diligence Process</h2>
+        <p className="text-gray-600 leading-relaxed mb-2">
+          Before closing, a comprehensive due diligence review is required to verify asset ownership, title validity, financial condition, and compliance with all contractual terms. The seller agrees to provide full and accurate documentation, financial statements, legal opinions, and any other requested information within 30 calendar days of initial agreement. Acceptance of the transaction is contingent upon satisfactory due diligence findings. Any material adverse findings may result in renegotiation, delay, or termination of the transaction without penalty to the acquiring entity.
+        </p>
+      </section>
+
+      <section className="mb-8">
+        <h2 className="text-2xl font-semibold text-gray-700 mb-4">10. Transaction Flow Summary</h2>
+        <ol className="list-decimal list-inside text-gray-600 ml-4 mt-2 space-y-1">
+          <li><strong>Initial Intake Submission (Mandatory):</strong> Complete the Project Intake Form with Business Plan, Balance Sheet, and Financial Proforma.</li>
+          <li><strong>Internal Review & Eligibility Decision:</strong> Projects are reviewed for viability and alignment. An Acceptance Notification is issued if eligible.</li>
+          <li><strong>Engagement of Law Firm & KYC Information:</strong> Once the seller's law firm for the escrow is engaged and the PPO is signed, the acquiring entity will provide all necessary KYC information.</li>
+          <li><strong>Execution of Private Placement Offering (PPO):</strong> Accepted projects execute a PPO agreement. This is a non-binding document.</li>
+          <li><strong>Confirmation of Funds for Escrow:</strong> Applicant confirms access to immediately available funds for the Commitment Fee (1% of Acquisition Value) and Closing Costs ($50,000 per $50MM in value).</li>
+          <li><strong>Execution of Closing Escrow Agreement:</strong> A Closing Escrow Agreement is executed by the seller, the acquiring entity, and the designated Custodian Escrow Attorney.</li>
+          <li><strong>SCD Issuance & Funding Release:</strong> Once escrow conditions are satisfied, the acquiring entity issues an SCD. The SCD is delivered through escrow and may be transferred to the seller's custodial securities account.</li>
+          <li><strong>Post-Closing Development Escrow (If Applicable):</strong> If development capital is included, a Development Escrow Agreement is established, and funds are disbursed in stages upon completion of verified project milestones.</li>
+          <li><strong>Post-Closing Agreements:</strong> Operating and Development Agreements, including roles, responsibilities, and management authority, will be negotiated and finalized within 30 calendar days following closing.</li>
+        </ol>
+      </section>
+    </div>
+  );
+
+  // Content for the "Ricaurte Energy Capital (REC) Client Engagement Roadmap" tab
+  const EngagementRoadmapContent = () => (
+    <div className="p-6">
+      <h1 className="text-3xl font-bold text-gray-800 mb-6">Ricaurte Energy Capital (REC) Client Engagement Roadmap</h1>
+
+      <section className="mb-8">
+        <h2 className="text-2xl font-semibold text-gray-700 mb-4">1. Initial Client Engagement & Opportunity Presentation</h2>
+        <ul className="list-disc list-inside text-gray-600 ml-4 mt-2 space-y-1">
+          <li><strong>Action:</strong> REC presents the comprehensive funding process and the unique opportunity to the potential client, detailing the acquisition model, CAPEX funding, and revenue share scheme. This includes explaining the benefits, requirements, and the overall structured approach.</li>
+          <li><strong>Purpose:</strong> To inform and attract qualified project owners, ensuring a clear initial understanding of the process.</li>
+        </ul>
+      </section>
+
+      <section className="mb-8">
+        <h2 className="text-2xl font-semibold text-gray-700 mb-4">2. Non-Disclosure & Non-Circumvention Agreement (NDNC) Execution</h2>
+        <ul className="list-disc list-inside text-gray-600 ml-4 mt-2 space-y-1">
+          <li><strong>Action:</strong> REC and the client execute a formal NDNC agreement.</li>
+          <li><strong>Purpose:</strong> To establish confidentiality and protect sensitive information exchanged during the preliminary discussions and due diligence, safeguarding the interests of all parties involved.</li>
+        </ul>
+      </section>
+
+      <section className="mb-8">
+        <h2 className="text-2xl font-semibold text-gray-700 mb-4">3. Client Submission & Initial Commitment</h2>
+        <ul className="list-disc list-inside text-gray-600 ml-4 mt-2 space-y-1">
+          <li><strong>Action:</strong>
+            <ul className="list-circle list-inside ml-4">
+              <li>The client completes a detailed intake form, providing essential information on the project sponsor, the project itself, and the chosen law firm that will represent them for the escrow process.</li>
+              <li>The client delivers the minimum required documents (Business Plan, Balance Sheet, Financial Proforma) into a secure data room.</li>
+              <li>The client provides written acknowledgment of their acceptance of the process, their willingness to proceed, and their demonstrated capacity to fulfill the initial economic needs (specifically the Commitment Fee and Closing Costs).</li>
+            </ul>
+          </li>
+          <li><strong>Purpose:</strong> To gather critical initial project data, confirm the client's serious intent, and ensure they understand and can meet the preliminary financial obligations. This step initiates the formal assessment process.</li>
+        </ul>
+      </section>
+
+      <section className="mb-8">
+        <h2 className="text-2xl font-semibold text-gray-700 mb-4">4. REC Internal Project Review & Preliminary Assessment</h2>
+        <ul className="list-disc list-inside text-gray-600 ml-4 mt-2 space-y-1">
+          <li><strong>Action:</strong> REC conducts an internal review of the submitted project information, performing a preliminary assessment for viability, alignment with the funding entity's mandate, and overall eligibility.</li>
+          <li><strong>Purpose:</strong> To qualify the project internally before presenting it to the funding entity, ensuring it meets initial criteria and has a strong potential for success.</li>
+        </ul>
+      </section>
+
+      <section className="mb-8">
+        <h2 className="text-2xl font-semibold text-gray-700 mb-4">5. Commercial Terms Discussion & Agreement</h2>
+        <ul className="list-disc list-inside text-gray-600 ml-4 mt-2 space-y-1">
+          <li><strong>Action:</strong> REC and the client engage in detailed discussions to agree upon the specific commercial terms and conditions for the project acquisition, the CAPEX funding, and the revenue share scheme. This includes negotiating the beneficial ownership percentage and other key financial parameters.</li>
+          <li><strong>Purpose:</strong> To establish a mutually agreeable financial framework for the transaction.</li>
+        </ul>
+      </section>
+
+      <section className="mb-8">
+        <h2 className="text-2xl font-semibold text-gray-700 mb-4">6. Fee Agreements & Contractual Paperwork (REC-Client)</h2>
+        <ul className="list-disc list-inside text-gray-600 ml-4 mt-2 space-y-1">
+          <li><strong>Action:</strong> REC and the client formally sign any necessary fee agreements and preliminary contractual paperwork governing REC's engagement and services in facilitating the transaction.</li>
+          <li><strong>Purpose:</strong> To formalize the relationship between REC and the client, outlining responsibilities and compensation.</li>
+        </ul>
+      </section>
+
+      <section className="mb-8">
+        <h2 className="text-2xl font-semibold text-gray-700 mb-4">7. Project Presentation to Funding Entity</h2>
+        <ul className="list-disc list-inside text-gray-600 ml-4 mt-2 space-y-1">
+          <li><strong>Action:</strong> REC formally presents the qualified project to the funding entity for their comprehensive internal due diligence and eligibility decision. This aligns with the funding entity's "Internal Review & Eligibility Decision" phase.</li>
+          <li><strong>Purpose:</strong> To secure the funding entity's acceptance and commitment to proceed with the project.</li>
+        </ul>
+      </section>
+
+      <section className="mb-8">
+        <h2 className="text-2xl font-semibold text-gray-700 mb-4">8. Funding Entity's Acceptance & Private Placement Offering (PPO) Issuance</h2>
+        <ul className="list-disc list-inside text-gray-600 ml-4 mt-2 space-y-1">
+          <li><strong>Action:</strong> If the project is deemed viable and aligned with the funding entity's objectives, the funding entity issues the Private Placement Offering (PPO) and other relevant initial documents to the client.</li>
+          <li><strong>Purpose:</strong> To provide the client with the formal, albeit non-binding, offer and framework for the transaction.</li>
+        </ul>
+      </section>
+
+      <section className="mb-8">
+        <h2 className="text-2xl font-semibold text-gray-700 mb-4">9. Client's Law Firm Engagement & PPO Execution (Client's Side)</h2>
+        <ul className="list-disc list-inside text-gray-600 ml-4 mt-2 space-y-1">
+          <li><strong>Action:</strong> The client formally engages their chosen law firm to act as the escrow attorney. Concurrently, the client reviews and signs the PPO.</li>
+          <li><strong>Purpose:</strong> To establish the legal framework for the escrow process and formally accept the non-binding PPO. <strong>Crucially, at this stage, the funding entity will provide all necessary KYC information to the client's engaged law firm.</strong> This ensures transparency and compliance as the transaction moves forward.</li>
+        </ul>
+      </section>
+
+      <hr className="my-8 border-t-2 border-gray-300" />
+
+      <section className="text-center">
+        <p className="text-gray-700 leading-relaxed mb-4">
+          By signing below, the Client acknowledges having read and fully understood the REC Client Engagement Roadmap, and confirms their readiness, willingness, and ability to proceed with the outlined process and fulfill all associated obligations.
+        </p>
+        <div className="mt-8 text-left inline-block">
+          <p className="text-gray-700 mb-2"><strong>Client Acknowledgment:</strong></p>
+          <p className="border-b border-gray-400 pb-1 mb-4 w-64">[Client Name/Company Name]</p>
+          <p className="border-b border-gray-400 pb-1 mb-4 w-64">[Authorized Signatory Name]</p>
+          <p className="border-b border-gray-400 pb-1 mb-4 w-64">[Title]</p>
+          <p className="border-b border-gray-400 pb-1 mb-4 w-64">[Date]</p>
+        </div>
+      </section>
+    </div>
+  );
+
+  // Content for the "Client Engagement Checklist" tab
+  const ChecklistContent = () => (
+    <div className="p-6">
+      <h1 className="text-3xl font-bold text-gray-800 mb-6">REC Client Engagement Checklist</h1>
+
+      <ul className="list-disc list-inside text-gray-700 space-y-3 text-lg">
+        <li><strong>Initial Client Engagement & Opportunity Presentation</strong></li>
+        <li><strong>Non-Disclosure & Non-Circumvention Agreement (NDNC) Execution</strong></li>
+        <li><strong>Client Submission & Initial Commitment:</strong>
+          <ul className="list-circle list-inside ml-6 mt-1 space-y-1">
+            <li>Complete intake form (sponsor, project, law firm data).</li>
+            <li>Deliver minimum required documents to data room.</li>
+            <li>Provide written acceptance of process, willingness to proceed, and capacity to fulfill economic needs (Commitment Fee, Closing Costs).</li>
+          </ul>
+        </li>
+        <li><strong>REC Internal Project Review & Preliminary Assessment</strong></li>
+        <li><strong>Commercial Terms Discussion & Agreement</strong></li>
+        <li><strong>Fee Agreements & Contractual Paperwork (REC-Client) Signed</strong></li>
+        <li><strong>Project Presentation to Funding Entity</strong></li>
+        <li><strong>Funding Entity's Acceptance & Private Placement Offering (PPO) Issuance</strong></li>
+        <li><strong>Client's Law Firm Engagement & PPO Execution (Client's Side):</strong>
+          <ul className="list-circle list-inside ml-6 mt-1 space-y-1">
+            <li>Client formally engages chosen law firm as escrow attorney.</li>
+            <li>Client reviews and signs the PPO.</li>
+            <li>Funding entity provides necessary KYC information to the client's engaged law firm.</li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  );
+
+  return (
+    <div className="min-h-screen bg-gray-100 font-sans text-gray-900 flex flex-col items-center py-10">
+      <script src="https://cdn.tailwindcss.com"></script>
+      <div className="w-full max-w-4xl bg-white rounded-lg shadow-xl overflow-hidden">
+        {/* Tabs Navigation */}
+        <div className="flex border-b border-gray-200">
+          <button
+            className={`flex-1 py-4 px-6 text-center text-lg font-medium rounded-tl-lg transition-all duration-300 ${
+              activeTab === 'fundingOpportunity'
+                ? 'bg-blue-600 text-white shadow-md'
+                : 'bg-gray-200 text-gray-700 hover:bg-gray-300'
+            }`}
+            onClick={() => setActiveTab('fundingOpportunity')}
+          >
+            Funding Opportunity
+          </button>
+          <button
+            className={`flex-1 py-4 px-6 text-center text-lg font-medium transition-all duration-300 ${
+              activeTab === 'engagementRoadmap'
+                ? 'bg-blue-600 text-white shadow-md'
+                : 'bg-gray-200 text-gray-700 hover:bg-gray-300'
+            }`}
+            onClick={() => setActiveTab('engagementRoadmap')}
+          >
+            Engagement Roadmap
+          </button>
+          <button
+            className={`flex-1 py-4 px-6 text-center text-lg font-medium rounded-tr-lg transition-all duration-300 ${
+              activeTab === 'checklist'
+                ? 'bg-blue-600 text-white shadow-md'
+                : 'bg-gray-200 text-gray-700 hover:bg-gray-300'
+            }`}
+            onClick={() => setActiveTab('checklist')}
+          >
+            Checklist
+          </button>
+        </div>
+
+        {/* Tab Content */}
+        <div className="p-6">
+          {activeTab === 'fundingOpportunity' && <FundingOpportunityContent />}
+          {activeTab === 'engagementRoadmap' && <EngagementRoadmapContent />}
+          {activeTab === 'checklist' && <ChecklistContent />}
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export default App;
+
